@@ -1,0 +1,316 @@
+class,train_images,val_images,val_correct,val_acc
+"1 2 Dollar,US Dollar,usa",19,5,1,20.0
+"1 2 Dollar,taiwan Dollar,taiwan",22,6,5,83.33
+"1 2 Franc,Swiss Franc,switzerland",25,7,3,42.86
+"1 2 New Sheqel,Israeli New Shekel,israel",26,6,5,83.33
+"1 4 Dollar,US Dollar,usa",25,7,5,71.43
+"1 Baht,Thai Baht,thailand",25,7,4,57.14
+"1 Cent,Australian dollar,australia",25,7,5,71.43
+"1 Cent,Canadian Dollar,canada",43,11,10,90.91
+"1 Cent,Euro,spain",18,5,1,20.0
+"1 Cent,Singapore Dollar,singapore",26,6,5,83.33
+"1 Cent,US Dollar,usa",26,6,3,50.0
+"1 Centavo,Brazilian Real,brazil",26,6,2,33.33
+"1 Dime,US Dollar,usa",25,7,3,42.86
+"1 Dollar,Australian dollar,australia",26,6,4,66.67
+"1 Dollar,Canadian Dollar,canada",43,11,11,100.0
+"1 Dollar,Hong Kong dollar,hong_kong",26,6,6,100.0
+"1 Dollar,New Zealand dollar,new_zealand",25,7,6,85.71
+"1 Dollar,Singapore Dollar,singapore",25,7,7,100.0
+"1 Dollar,US Dollar,usa",14,4,3,75.0
+"1 Dollar,taiwan Dollar,taiwan",18,5,4,80.0
+"1 Euro,Euro,austria",18,4,2,50.0
+"1 Euro,Euro,belgium",18,4,0,0.0
+"1 Euro,Euro,cyprus",18,4,2,50.0
+"1 Euro,Euro,estonia",18,4,0,0.0
+"1 Euro,Euro,finland",18,4,2,50.0
+"1 Euro,Euro,france",18,4,3,75.0
+"1 Euro,Euro,germany",18,4,4,100.0
+"1 Euro,Euro,greece",18,4,3,75.0
+"1 Euro,Euro,ireland",18,4,0,0.0
+"1 Euro,Euro,italy",18,4,2,50.0
+"1 Euro,Euro,latvia",18,4,3,75.0
+"1 Euro,Euro,lithuania",18,4,1,25.0
+"1 Euro,Euro,luxembourg",18,4,3,75.0
+"1 Euro,Euro,malta",18,4,1,25.0
+"1 Euro,Euro,netherlands",18,4,2,50.0
+"1 Euro,Euro,portugal",18,4,4,100.0
+"1 Euro,Euro,slovakia",18,4,3,75.0
+"1 Euro,Euro,slovenia",18,4,3,75.0
+"1 Euro,Euro,spain",43,11,5,45.45
+"1 Forint,Hungarian Forint,hungary",25,7,5,71.43
+"1 Franc,Swiss Franc,switzerland",15,4,1,25.0
+"1 Grosz,Polish Zloty,poland",25,7,4,57.14
+"1 Jiao,Chinese Yuan Renminbi,china",43,11,9,81.82
+"1 Kopek,Russian Ruble,russia",26,6,2,33.33
+"1 Koruna,Czech Koruna,czech_republic",43,11,10,90.91
+"1 Krona,Swedish Krona,sweden",26,6,1,16.67
+"1 Krone,Danish Krone,denmark",26,6,2,33.33
+"1 Krone,Norwegian Krone,norway",26,6,5,83.33
+"1 Kroon,Estonian kroon,Estonia",19,5,2,40.0
+"1 Kurus,Turkish Lira,turkey",26,6,3,50.0
+"1 Lira,Turkish Lira,turkey",26,6,2,33.33
+"1 New Sheqel,Israeli New Shekel,israel",14,4,2,50.0
+"1 Paisa, Pakistan Rupee, Pakistan",30,8,7,87.5
+"1 Penny,British Pound,united_kingdom",26,6,5,83.33
+"1 Peso,Chilean Peso,chile",43,11,11,100.0
+"1 Peso,Mexican peso,mexico",25,7,6,85.71
+"1 Piso,Philipine peso,philippines",25,7,4,57.14
+"1 Pound,British Pound,united_kingdom",43,11,9,81.82
+"1 Rand,South African Rand,south_africa",26,6,4,66.67
+"1 Rappen,Swiss Franc,switzerland",26,6,2,33.33
+"1 Real,Brazilian Real,brazil",25,7,7,100.0
+"1 Ruble,Russian Ruble,russia",25,7,6,85.71
+"1 Rupee,Indian Rupee,india",25,7,5,71.43
+"1 Rupee,Pakistan Rupee,pakistan",26,6,4,66.67
+"1 Satang,Thai Baht,thailand",22,6,5,83.33
+"1 Sen,Malaysian Ringgit,malaysia",26,6,4,66.67
+"1 Sentimo,Philipine peso,philippines",25,7,5,71.43
+"1 Won,Korean Won,south_korea",25,7,5,71.43
+"1 Yen,Japanese Yen,japan",24,6,6,100.0
+"1 Yuan,Chinese Yuan Renminbi,china",43,11,9,81.82
+"1 Zloty,Polish Zloty,poland",26,6,4,66.67
+"1 euro Cent,Euro,spain",25,7,0,0.0
+"10 Agorot,Israeli New Shekel,israel",25,7,4,57.14
+"10 Baht,Thai Baht,thailand",25,7,7,100.0
+"10 Centavos,Brazilian Real,brazil",26,6,2,33.33
+"10 Centavos,Mexican peso,mexico",26,6,4,66.67
+"10 Cents,Australian dollar,australia",24,6,5,83.33
+"10 Cents,Canadian Dollar,canada",43,11,10,90.91
+"10 Cents,Hong Kong dollar,hong_kong",26,6,5,83.33
+"10 Cents,New Zealand dollar,new_zealand",25,7,4,57.14
+"10 Cents,Singapore Dollar,singapore",25,7,7,100.0
+"10 Cents,South African Rand,south_africa",25,7,5,71.43
+"10 Dollars,taiwan Dollar,taiwan",25,7,3,42.86
+"10 Dram,Armenian dram,Armenia",72,18,18,100.0
+"10 Forint,Hungarian Forint,hungary",25,7,7,100.0
+"10 Groszy,Polish Zloty,poland",26,6,5,83.33
+"10 Hellers,Czech Koruna,czech_republic",43,11,8,72.73
+"10 Kopeks,Russian Ruble,russia",25,7,2,28.57
+"10 Korun,Czech Koruna,czech_republic",43,11,9,81.82
+"10 Kroner,Danish Krone,denmark",25,7,7,100.0
+"10 Kroner,Norwegian Krone,norway",26,6,5,83.33
+"10 Kronor,Swedish Krona,sweden",26,6,2,33.33
+"10 Kurus,Turkish Lira,turkey",25,7,3,42.86
+"10 New Sheqalim,Israeli New Shekel,israel",25,7,6,85.71
+"10 Ore,Swedish Krona,sweden",25,7,3,42.86
+"10 Paise, Pakistan Rupee, Pakistan",86,22,22,100.0
+"10 Pence,British Pound,united_kingdom",26,6,4,66.67
+"10 Pesos,Chilean Peso,chile",43,11,10,90.91
+"10 Pesos,Mexican peso,mexico",26,6,6,100.0
+"10 Piso,Philipine peso,philippines",26,6,4,66.67
+"10 Rappen,Swiss Franc,switzerland",26,6,2,33.33
+"10 Rubles,Russian Ruble,russia",26,6,4,66.67
+"10 Rupees,Indian Rupee,india",26,6,5,83.33
+"10 Rupees,Pakistan Rupee,pakistan",26,6,5,83.33
+"10 Satang,Thai Baht,thailand",26,6,4,66.67
+"10 Sen,Malaysian Ringgit,malaysia",25,7,4,57.14
+"10 Senti,Estonian kroon,Estonia",25,7,2,28.57
+"10 Sentimos,Philipine peso,philippines",26,6,5,83.33
+"10 Won,Korean Won,south_korea",25,7,4,57.14
+"10 Yen,Japanese Yen,japan",26,6,6,100.0
+"10 euro Cent,Euro,spain",26,6,1,16.67
+"100 Dram,Armenian dram,Armenia",72,18,18,100.0
+"100 Forint,Hungarian Forint,hungary",26,6,6,100.0
+"100 Pesos,Chilean Peso,chile",43,11,10,90.91
+"100 Rupiah,Indonesian Rupiah,indonesia",26,6,3,50.0
+"100 Won,Korean Won,south_korea",26,6,0,0.0
+"100 Yen,Japanese Yen,japan",25,7,4,57.14
+"1000 Rupiah,Indonesian Rupiah,indonesia",25,7,6,85.71
+"2 Baht,Thai Baht,thailand",26,6,4,66.67
+"2 Cents,Australian dollar,australia",26,6,6,100.0
+"2 Cents,Euro,austria",18,4,4,100.0
+"2 Cents,Euro,belgium",19,5,4,80.0
+"2 Cents,Euro,cyprus",16,4,3,75.0
+"2 Cents,Euro,finland",15,4,2,50.0
+"2 Cents,Euro,france",20,5,2,40.0
+"2 Cents,Euro,germany",18,4,2,50.0
+"2 Cents,Euro,ireland",17,4,4,100.0
+"2 Cents,Euro,italy",22,6,6,100.0
+"2 Cents,Euro,latvia",17,4,4,100.0
+"2 Cents,Euro,lithuania",17,4,1,25.0
+"2 Cents,Euro,luxembourg",23,6,6,100.0
+"2 Cents,Euro,malta",22,5,3,60.0
+"2 Cents,Euro,netherlands",17,4,2,50.0
+"2 Cents,Euro,portugal",22,6,6,100.0
+"2 Cents,Euro,slovakia",22,6,4,66.67
+"2 Cents,Euro,spain",18,5,0,0.0
+"2 Dollars,Australian dollar,australia",26,6,3,50.0
+"2 Dollars,Canadian Dollar,canada",43,11,10,90.91
+"2 Dollars,Hong Kong dollar,hong_kong",24,6,5,83.33
+"2 Dollars,New Zealand dollar,new_zealand",26,6,5,83.33
+"2 Euro,Euro,austria",18,5,3,60.0
+"2 Euro,Euro,belgium",16,4,1,25.0
+"2 Euro,Euro,cyprus",19,5,4,80.0
+"2 Euro,Euro,estonia",18,4,4,100.0
+"2 Euro,Euro,finland",20,5,5,100.0
+"2 Euro,Euro,france",17,4,4,100.0
+"2 Euro,Euro,germany",21,5,5,100.0
+"2 Euro,Euro,greece",22,5,4,80.0
+"2 Euro,Euro,ireland",21,5,4,80.0
+"2 Euro,Euro,italy",18,5,5,100.0
+"2 Euro,Euro,latvia",20,5,3,60.0
+"2 Euro,Euro,lithuania",18,5,3,60.0
+"2 Euro,Euro,luxembourg",22,5,5,100.0
+"2 Euro,Euro,malta",18,5,5,100.0
+"2 Euro,Euro,netherlands",20,5,5,100.0
+"2 Euro,Euro,portugal",18,5,4,80.0
+"2 Euro,Euro,slovakia",18,4,3,75.0
+"2 Euro,Euro,slovenia",17,4,2,50.0
+"2 Euro,Euro,spain",44,11,4,36.36
+"2 Forint,Hungarian Forint,hungary",25,7,4,57.14
+"2 Francs,Swiss Franc,switzerland",25,7,2,28.57
+"2 Grosze,Polish Zloty,poland",25,7,4,57.14
+"2 Koruny,Czech Koruna,czech_republic",43,11,10,90.91
+"2 Kroner,Danish Krone,denmark",26,6,1,16.67
+"2 Kronor,Swedish Krona,sweden",25,7,6,85.71
+"2 New Sheqalim,Israeli New Shekel,israel",21,5,3,60.0
+"2 Paise, Pakistan Rupee, Pakistan",69,17,16,94.12
+"2 Pence,British Pound,united_kingdom",25,7,5,71.43
+"2 Pesos,Mexican peso,mexico",26,6,2,33.33
+"2 Pounds,British Pound,united_kingdom",43,11,10,90.91
+"2 Rand,South African Rand,south_africa",26,6,5,83.33
+"2 Rubles,Russian Ruble,russia",26,6,6,100.0
+"2 Rupees,Indian Rupee,india",25,7,2,28.57
+"2 Rupees,Pakistan Rupee,pakistan",26,6,2,33.33
+"2 Zlote,Polish Zloty,poland",25,7,4,57.14
+"2 euro Cent,Euro,spain",25,7,1,14.29
+"20 Centavos,Mexican peso,mexico",25,7,4,57.14
+"20 Cents,Australian dollar,australia",22,5,4,80.0
+"20 Cents,Euro,austria",18,4,4,100.0
+"20 Cents,Euro,belgium",18,4,1,25.0
+"20 Cents,Euro,cyprus",18,4,4,100.0
+"20 Cents,Euro,finland",18,4,2,50.0
+"20 Cents,Euro,france",18,4,3,75.0
+"20 Cents,Euro,germany",18,4,3,75.0
+"20 Cents,Euro,greece",18,5,3,60.0
+"20 Cents,Euro,ireland",18,4,3,75.0
+"20 Cents,Euro,italy",18,4,3,75.0
+"20 Cents,Euro,latvia",18,4,2,50.0
+"20 Cents,Euro,lithuania",18,4,2,50.0
+"20 Cents,Euro,luxembourg",18,4,3,75.0
+"20 Cents,Euro,malta",18,4,3,75.0
+"20 Cents,Euro,netherlands",18,4,2,50.0
+"20 Cents,Euro,portugal",18,4,0,0.0
+"20 Cents,Euro,slovakia",18,4,3,75.0
+"20 Cents,Euro,spain",18,4,0,0.0
+"20 Cents,New Zealand dollar,new_zealand",25,7,6,85.71
+"20 Cents,Singapore Dollar,singapore",26,6,5,83.33
+"20 Cents,South African Rand,south_africa",26,6,2,33.33
+"20 Dollars,taiwan Dollar,taiwan",22,5,2,40.0
+"20 Dram,Armenian dram,Armenia",72,18,18,100.0
+"20 Forint,Hungarian Forint,hungary",25,7,4,57.14
+"20 Groszy,Polish Zloty,poland",26,6,2,33.33
+"20 Hellers,Czech Koruna,czech_republic",43,11,9,81.82
+"20 Korun,Czech Koruna,czech_republic",25,7,6,85.71
+"20 Kroner,Danish Krone,denmark",26,6,3,50.0
+"20 Kroner,Norwegian Krone,norway",26,6,4,66.67
+"20 Pence,British Pound,united_kingdom",43,11,11,100.0
+"20 Rappen,Swiss Franc,switzerland",25,7,7,100.0
+"20 Sen,Malaysian Ringgit,malaysia",26,6,2,33.33
+"20 Senti,Estonian kroon,Estonia",21,5,4,80.0
+"20 euro Cent,Euro,spain",25,7,4,57.14
+"200 Dram,Armenian dram,Armenia",72,18,18,100.0
+"200 Forint,Hungarian Forint,hungary",25,7,6,85.71
+"200 Rupiah,Indonesian Rupiah,indonesia",25,7,4,57.14
+"25 Centavos,Brazilian Real,brazil",25,7,6,85.71
+"25 Cents,Canadian Dollar,canada",43,11,7,63.64
+"25 Kurus,Turkish Lira,turkey",26,6,2,33.33
+"25 Ore,Danish Krone,denmark",25,6,6,100.0
+"25 Paise,Indian Rupee,india",26,6,4,66.67
+"25 Satang,Thai Baht,thailand",26,6,4,66.67
+"25 Sentimos,Philipine peso,philippines",25,7,1,14.29
+"5 Agorot,Israeli New Shekel,israel",26,6,2,33.33
+"5 Baht,Thai Baht,thailand",26,6,3,50.0
+"5 Centavos,Brazilian Real,brazil",25,7,5,71.43
+"5 Centavos,Mexican peso,mexico",26,6,5,83.33
+"5 Cents,Australian dollar,australia",24,6,5,83.33
+"5 Cents,Canadian Dollar,canada",43,11,11,100.0
+"5 Cents,New Zealand dollar,new_zealand",26,6,5,83.33
+"5 Cents,Singapore Dollar,singapore",25,7,6,85.71
+"5 Cents,South African Rand,south_africa",26,6,6,100.0
+"5 Cents,US Dollar,usa",26,6,5,83.33
+"5 Dollars,Hong Kong dollar,hong_kong",26,6,6,100.0
+"5 Dollars,Singapore Dollar,singapore",11,3,0,0.0
+"5 Dollars,taiwan Dollar,taiwan",26,6,4,66.67
+"5 Forint,Hungarian Forint,hungary",26,6,3,50.0
+"5 Francs,Swiss Franc,switzerland",26,6,2,33.33
+"5 Groszy,Polish Zloty,poland",26,6,5,83.33
+"5 Jiao,Chinese Yuan Renminbi,china",43,11,8,72.73
+"5 Kopeks,Russian Ruble,russia",26,6,4,66.67
+"5 Korun,Czech Koruna,czech_republic",43,11,11,100.0
+"5 Kroner,Danish Krone,denmark",25,7,5,71.43
+"5 Kroner,Norwegian Krone,norway",25,7,4,57.14
+"5 Kronor,Swedish Krona,sweden",26,6,5,83.33
+"5 Krooni,Estonian kroon,Estonia",10,3,0,0.0
+"5 Kurus,Turkish Lira,turkey",26,6,5,83.33
+"5 New Sheqalim,Israeli New Shekel,israel",26,6,5,83.33
+"5 Paise, Pakistan Rupee, Pakistan",86,22,22,100.0
+"5 Pence,British Pound,united_kingdom",25,6,2,33.33
+"5 Pesos,Chilean Peso,chile",43,11,7,63.64
+"5 Pesos,Mexican peso,mexico",25,7,3,42.86
+"5 Piso,Philipine peso,philippines",25,7,5,71.43
+"5 Rand,South African Rand,south_africa",26,6,5,83.33
+"5 Rappen,Swiss Franc,switzerland",26,6,5,83.33
+"5 Rubles,Russian Ruble,russia",26,6,4,66.67
+"5 Rupees,Indian Rupee,india",26,6,2,33.33
+"5 Rupees,Pakistan Rupee,pakistan",26,6,4,66.67
+"5 Satang,Thai Baht,thailand",22,6,4,66.67
+"5 Sen,Malaysian Ringgit,malaysia",25,7,4,57.14
+"5 Senti,Estonian kroon,Estonia",14,3,3,100.0
+"5 Sentimos,Philipine peso,philippines",25,7,5,71.43
+"5 Won,Korean Won,south_korea",24,6,6,100.0
+"5 Yen,Japanese Yen,japan",24,6,6,100.0
+"5 Zlotych,Polish Zloty,poland",26,6,4,66.67
+"5 euro Cent,Euro,spain",25,7,4,57.14
+"50 Centavos,Mexican peso,mexico",25,7,1,14.29
+"50 Cents,Australian dollar,australia",22,6,5,83.33
+"50 Cents,Canadian Dollar,canada",43,11,8,72.73
+"50 Cents,Euro,austria",17,4,4,100.0
+"50 Cents,Euro,belgium",17,4,3,75.0
+"50 Cents,Euro,cyprus",18,5,5,100.0
+"50 Cents,Euro,finland",18,5,2,40.0
+"50 Cents,Euro,france",22,5,2,40.0
+"50 Cents,Euro,germany",18,4,2,50.0
+"50 Cents,Euro,greece",22,5,1,20.0
+"50 Cents,Euro,ireland",14,4,2,50.0
+"50 Cents,Euro,italy",22,5,2,40.0
+"50 Cents,Euro,latvia",14,3,2,66.67
+"50 Cents,Euro,lithuania",19,5,0,0.0
+"50 Cents,Euro,luxembourg",21,5,2,40.0
+"50 Cents,Euro,malta",22,5,2,40.0
+"50 Cents,Euro,netherlands",24,6,1,16.67
+"50 Cents,Euro,portugal",25,7,5,71.43
+"50 Cents,Euro,slovakia",22,5,1,20.0
+"50 Cents,Euro,spain",26,7,2,28.57
+"50 Cents,Hong Kong dollar,hong_kong",26,6,5,83.33
+"50 Cents,New Zealand dollar,new_zealand",26,6,6,100.0
+"50 Cents,Singapore Dollar,singapore",26,6,6,100.0
+"50 Cents,South African Rand,south_africa",25,7,6,85.71
+"50 Dollars,taiwan Dollar,taiwan",24,6,3,50.0
+"50 Dram,Armenian dram,Armenia",72,18,18,100.0
+"50 Forint,Hungarian Forint,hungary",25,7,6,85.71
+"50 Groszy,Polish Zloty,poland",26,6,4,66.67
+"50 Hellers,Czech Koruna,czech_republic",43,11,11,100.0
+"50 Kopeks,Russian Ruble,russia",26,6,4,66.67
+"50 Korun,Czech Koruna,czech_republic",25,7,7,100.0
+"50 Kurus,Turkish Lira,turkey",26,6,5,83.33
+"50 Ore,Danish Krone,denmark",26,6,5,83.33
+"50 Ore,Norwegian Krone,norway",25,7,5,71.43
+"50 Ore,Swedish Krona,sweden",26,6,6,100.0
+"50 Paise, Pakistan Rupee, Pakistan",51,13,13,100.0
+"50 Paise,Indian Rupee,india",25,7,5,71.43
+"50 Pence,British Pound,united_kingdom",43,11,10,90.91
+"50 Pesos,Chilean Peso,chile",43,11,10,90.91
+"50 Rupiah,Indonesian Rupiah,indonesia",25,7,5,71.43
+"50 Satang,Thai Baht,thailand",24,6,2,33.33
+"50 Sen,Malaysian Ringgit,malaysia",26,6,5,83.33
+"50 Senti,Estonian kroon,Estonia",23,6,5,83.33
+"50 Won,Korean Won,south_korea",25,7,4,57.14
+"50 Yen,Japanese Yen,japan",26,6,5,83.33
+"50 euro Cent,Euro,spain",26,6,3,50.0
+"500 Dram,Armenian dram,Armenia",72,18,18,100.0
+"500 Pesos,Chilean Peso,chile",42,11,11,100.0
+"500 Rupiah,Indonesian Rupiah,indonesia",26,6,5,83.33
+"500 Won,Korean Won,south_korea",26,6,5,83.33
+"500 Yen,Japanese Yen,japan",22,5,4,80.0

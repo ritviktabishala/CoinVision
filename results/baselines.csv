@@ -1,0 +1,10 @@
+classifier,features,feature_dim,top1,top1_no_near_copy,macro_f1,fit_seconds
+Fine-tuned end-to-end (CoinVision),ResNet18 + MLP head,512,70.88,56.76,66.32,
+Majority class,none,0,1.06,1.59,0.01,0.0
+Logistic regression,Colour histogram,512,37.51,12.44,29.0,43.3
+"k-NN (k=1, cosine)",ImageNet ResNet18 (frozen),512,70.44,51.92,64.14,0.1
+"k-NN (k=5, cosine, distance-weighted)",ImageNet ResNet18 (frozen),512,69.38,50.33,63.18,0.0
+Logistic regression,ImageNet ResNet18 (frozen),512,77.19,63.61,73.24,15.2
+Linear SVM,ImageNet ResNet18 (frozen),512,75.84,61.69,70.61,629.7
+"k-NN (k=1, cosine)",Fine-tuned ResNet18,512,76.08,61.69,71.18,0.1
+Logistic regression,Fine-tuned ResNet18,512,79.8,67.95,77.1,14.8

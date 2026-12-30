@@ -1,0 +1,16 @@
+true,predicted,count
+"50 Centavos,Mexican peso,mexico","10 Centavos,Mexican peso,mexico",5
+"100 Won,Korean Won,south_korea","500 Won,Korean Won,south_korea",4
+"2 Kroner,Danish Krone,denmark","5 Kroner,Danish Krone,denmark",4
+"5 Pesos,Chilean Peso,chile","10 Pesos,Chilean Peso,chile",4
+"20 Cents,Euro,portugal","50 Cents,Euro,portugal",4
+"1 Krona,Swedish Krona,sweden","5 Kronor,Swedish Krona,sweden",3
+"1 Euro,Euro,malta","2 Euro,Euro,malta",3
+"1 euro Cent,Euro,spain","1 Euro,Euro,spain",3
+"10 Kopeks,Russian Ruble,russia","50 Kopeks,Russian Ruble,russia",3
+"10 euro Cent,Euro,spain","50 Cents,Euro,spain",3
+"10 Senti,Estonian kroon,Estonia","20 Senti,Estonian kroon,Estonia",3
+"25 Sentimos,Philipine peso,philippines","50 Cents,Hong Kong dollar,hong_kong",3
+"50 Cents,Euro,netherlands","20 Cents,Euro,netherlands",3
+"10 Kronor,Swedish Krona,sweden","10 Kroner,Danish Krone,denmark",3
+"10 Cents,New Zealand dollar,new_zealand","5 Cents,New Zealand dollar,new_zealand",3

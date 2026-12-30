@@ -1,0 +1,20 @@
+{
+  "cos>=0.95": {
+    "val_images": 1142,
+    "percent_of_val": 55.06,
+    "acc_on_these": 85.99,
+    "acc_on_rest": 52.36
+  },
+  "cos>=0.975": {
+    "val_images": 876,
+    "percent_of_val": 42.24,
+    "acc_on_these": 90.18,
+    "acc_on_rest": 56.76
+  },
+  "cos>=0.99": {
+    "val_images": 764,
+    "percent_of_val": 36.84,
+    "acc_on_these": 90.18,
+    "acc_on_rest": 59.62
+  }
+}

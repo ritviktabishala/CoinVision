@@ -1,0 +1,5 @@
+outcome,count,percent_of_val
+correct,1470,70.88
+wrong country,262,12.63
+"same currency, wrong denomination",241,11.62
+"same currency, wrong country",101,4.87

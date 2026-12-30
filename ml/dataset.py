@@ -10,19 +10,19 @@ class CoinDataset(Dataset):
         self.transform = transform
 
         self.to_tensor = T.ToTensor()
+        # Index by exact file stem once: glob(f"{id}*") rescanned the folder per image and "1*" also matches 10.png.
+        self.paths = {p.stem: p for p in self.img_dir.iterdir()}
 
     def __len__(self):
         return len(self.df)
 
     def __getitem__(self, idx):
         image_id = str(self.df.loc[idx, "Id"])
-        
-        matching_files = list(self.img_dir.glob(f"{image_id}*"))
 
-        if not matching_files:
+        img_path = self.paths.get(image_id)
+
+        if img_path is None:
             raise FileNotFoundError(f"Could not find any image matching ID: {image_id} in {self.img_dir}")
-
-        img_path = matching_files[0]
         
         try:
             image = Image.open(img_path).convert("RGB")

@@ -1,0 +1,7 @@
+file,true,pred,confidence
+correct_11092,"10 Paise, Pakistan Rupee, Pakistan","10 Paise, Pakistan Rupee, Pakistan",0.9999
+correct_11019,"10 Paise, Pakistan Rupee, Pakistan","10 Paise, Pakistan Rupee, Pakistan",0.9998
+correct_2084,"2 Koruny,Czech Koruna,czech_republic","2 Koruny,Czech Koruna,czech_republic",0.9998
+wrong_5266,"1 Rupee,Pakistan Rupee,pakistan","1 Cent,Canadian Dollar,canada",0.9836
+wrong_9718,"1 Kroon,Estonian kroon,Estonia","50 Cents,Euro,luxembourg",0.9394
+wrong_6716,"5 Rand,South African Rand,south_africa","10 Piso,Philipine peso,philippines",0.9329
